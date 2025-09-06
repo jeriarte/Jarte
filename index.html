@@ -1,92 +1,153 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>J&I ARTES EM MADEIRAS</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J&I Artes em Madeiras</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0;
       padding: 0;
-      background: #f8f8f8;
+      background-color: #f8f8f8;
       color: #333;
     }
     header {
-      background: #444;
-      color: #fff;
+      background-color: #5a3e2b;
+      color: white;
+      text-align: center;
       padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background-color: #7b563c;
+      padding: 10px;
       text-align: center;
     }
     nav a {
-      color: #fff;
-      margin: 0 10px;
+      color: white;
+      margin: 0 15px;
       text-decoration: none;
+      font-weight: bold;
     }
-    .container {
-      max-width: 900px;
-      margin: 30px auto;
+    section {
+      max-width: 1000px;
+      margin: auto;
       padding: 20px;
-      background: #fff;
-      border-radius: 10px;
-      box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+    }
+    .sobre, .contatos, .categorias {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #5a3e2b;
+      border-bottom: 2px solid #5a3e2b;
+      padding-bottom: 5px;
+    }
+    .contato-item {
+      margin-bottom: 10px;
     }
     footer {
-      text-align: center;
-      background: #444;
+      background-color: #5a3e2b;
       color: white;
-      padding: 15px;
-      margin-top: 50px;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+    .categoria {
+      margin-bottom: 20px;
+    }
+    .categoria h3 {
+      margin-bottom: 10px;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 10px;
+    }
+    .galeria div {
+      background-color: #ddd;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #666;
+      font-size: 14px;
+      border: 1px solid #ccc;
     }
   </style>
 </head>
 <body>
+
   <header>
     <h1>J&I ARTES EM MADEIRAS</h1>
-    <p>O que muitos não dão valor, conseguimos transformar em arte rústica em madeiras. Faça já seu orçamento!</p>
-    <nav>
-      <a href="index.html">🏠 Início</a>
-      <a href="#sobre">📖 Sobre Nós</a>
-      <a href="#servicos">🪵 Serviços</a>
-      <a href="#galeria">🖼️ Galeria</a>
-      <a href="#contato">📞 Contato</a>
-      <a href="blog.html">🍲 Blog Restaurante</a>
-    </nav>
+    <p><em>O que muitos não dão valor conseguimos transformar em arte rústica em madeiras. Faça já seu orçamento.</em></p>
   </header>
 
-  <div class="container" id="sobre">
-    <h2>Sobre Nós</h2>
-    <p>Somos especialistas em carpintaria e artesanato em madeira. Trabalhamos com dedicação para transformar madeira em arte rústica única.</p>
-  </div>
+  <nav>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#categorias">Categorias</a>
+    <a href="#contatos">Contatos</a>
+  </nav>
 
-  <div class="container" id="servicos">
-    <h2>Serviços</h2>
-    <ul>
-      <li>Itens de Decoração</li>
-      <li>Cercas</li>
-      <li>Currais</li>
-      <li>Móveis</li>
-    </ul>
-  </div>
+  <section id="sobre" class="sobre">
+    <h2>Sobre nós</h2>
+    <p>Na J&I Artes em Madeiras, unimos a experiência e a paixão pela carpintaria e pelo artesanato para criar peças únicas e personalizadas. Trabalhamos com materiais selecionados e técnicas artesanais, transformando madeira em arte que valoriza qualquer ambiente.</p>
+  </section>
 
-  <div class="container" id="galeria">
-    <h2>Galeria</h2>
-    <p>Adicione suas fotos aqui futuramente.</p>
-  </div>
+  <section id="categorias" class="categorias">
+    <h2>Categorias</h2>
 
-  <div class="container" id="contato">
-    <h2>Contato</h2>
-    <p>📧 E-mail: jeriarteemmadeira@gmail.com</p>
-    <p>📱 WhatsApp:</p>
-    <ul>
-      <li>Ivan: +55 34 99893-3615</li>
-      <li>Renata: +55 34 99699-5777</li>
-      <li>Jean: +55 34 99671-3379</li>
-    </ul>
-  </div>
+    <div class="categoria">
+      <h3>Itens de decoração</h3>
+      <div class="galeria">
+        <div>Foto 1</div>
+        <div>Foto 2</div>
+        <div>Foto 3</div>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <h3>Cercas</h3>
+      <div class="galeria">
+        <div>Foto 1</div>
+        <div>Foto 2</div>
+        <div>Foto 3</div>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <h3>Currais</h3>
+      <div class="galeria">
+        <div>Foto 1</div>
+        <div>Foto 2</div>
+        <div>Foto 3</div>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <h3>Móveis</h3>
+      <div class="galeria">
+        <div>Foto 1</div>
+        <div>Foto 2</div>
+        <div>Foto 3</div>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="contatos" class="contatos">
+    <h2>Contatos</h2>
+    <div class="contato-item">📞 Ivan: <a href="https://wa.me/5534998933615" target="_blank">+55 34 99893-3615</a></div>
+    <div class="contato-item">📞 Renata: <a href="https://wa.me/5534996995777" target="_blank">+55 34 99699-5777</a></div>
+    <div class="contato-item">📞 Jean: <a href="https://wa.me/5534996713379" target="_blank">+55 34 99671-3379</a></div>
+    <div class="contato-item">📧 Email: <a href="mailto:jeriarteemmadeira@gmail.com">jeriarteemmadeira@gmail.com</a></div>
+  </section>
 
   <footer>
-    <p>© 2025 J&I ARTES EM MADEIRAS</p>
+    &copy; 2025 J&I Artes em Madeiras - Todos os direitos reservados.
   </footer>
+
 </body>
 </html>
